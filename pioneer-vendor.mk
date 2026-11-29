@@ -197,6 +197,8 @@ PRODUCT_COPY_FILES += \
     vendor/sony/pioneer/proprietary/etc/customization/modem/amss_fsg_pioneer_vodafone_uk_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_pioneer_vodafone_uk_volte_vowifi_tar.mbn \
     vendor/sony/pioneer/proprietary/etc/customization/modem/amss_fsg_pioneer_wind_canada_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_pioneer_wind_canada_tar.mbn \
     vendor/sony/pioneer/proprietary/etc/customization/modem/amss_fsg_pioneer_yes_my_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_pioneer_yes_my_ims_tar.mbn \
+    vendor/sony/pioneer/proprietary/etc/permissions/com.sonymobile.camera.addon.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.sonymobile.camera.addon.xml \
+    vendor/sony/pioneer/proprietary/framework/com.sonymobile.camera.addon_impl.jar:$(TARGET_COPY_OUT_SYSTEM)/framework/com.sonymobile.camera.addon_impl.jar \
     vendor/sony/pioneer/proprietary/vendor/bin/cnss-daemon:$(TARGET_COPY_OUT_VENDOR)/bin/cnss-daemon \
     vendor/sony/pioneer/proprietary/vendor/bin/hw/android.hardware.keymaster@3.0-service-qti:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.keymaster@3.0-service-qti \
     vendor/sony/pioneer/proprietary/vendor/bin/hw/vendor.semc.hardware.secd@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.semc.hardware.secd@1.0-service \
@@ -521,3 +523,14 @@ PRODUCT_COPY_FILES += \
     vendor/sony/pioneer/proprietary/vendor/lib64/libkeymasterutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeymasterutils.so \
     vendor/sony/pioneer/proprietary/vendor/lib64/libsuntory.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsuntory.so \
     vendor/sony/pioneer/proprietary/vendor/lib64/vendor.somc.hardware.security.secd@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.somc.hardware.security.secd@1.0.so
+
+PRODUCT_PACKAGES += \
+    CameraAddonPermission \
+    CameraCommonPermission \
+    CameraExtensionPermission-release \
+    ArtFilterCamera-xxhdpi-release \
+    CameraCommon \
+    CameraPanorama-release \
+    SemcCameraUI-odm-xxhdpi-release \
+    SomcMovieCreator-release \
+    SoundPhotoCamera-xxhdpi-release
